@@ -172,11 +172,48 @@ func remove_from_selection() -> void:
 ## Creates gizmos.
 func add_gizmos() -> void:
 	pass
+	#var gizmo: Gizmo = Gizmo.new()
+	#gizmo.position = Vector2(0.0, Units.mm_to_px(-minor))
+	#gizmo.position_changed.connect(_on_minor_gizmo_position_changed)
+	#gizmo.graphics_node = self
+	#add_child(gizmo)
+	#gizmos.append(gizmo)
+	#
+	#gizmo = gizmo.duplicate()
+	#gizmo.position = Vector2(Units.mm_to_px(major), 0.0)
+	#gizmo.position_changed.connect(_on_major_gizmo_position_changed)
+	#gizmo.graphics_node = self
+	#add_child(gizmo)
+	#gizmos.append(gizmo)
+	#
+	#gizmo = gizmo.duplicate()
+	#gizmo.position = Vector2(0.0, Units.mm_to_px(minor))
+	#gizmo.position_changed.connect(_on_minor_gizmo_position_changed)
+	#gizmo.graphics_node = self
+	#add_child(gizmo)
+	#gizmos.append(gizmo)
+	#
+	#gizmo = gizmo.duplicate()
+	#gizmo.position = Vector2(Units.mm_to_px(-major), 0.0)
+	#gizmo.position_changed.connect(_on_major_gizmo_position_changed)
+	#gizmo.graphics_node = self
+	#add_child(gizmo)
+	#gizmos.append(gizmo)
+
+
+#func _on_minor_gizmo_position_changed(gizmo_position: Vector2) -> void:
+	#minor = Units.px_to_mm(gizmo_position.length())
+#
+#
+#func _on_major_gizmo_position_changed(gizmo_position: Vector2) -> void:
+	#major = Units.px_to_mm(gizmo_position.length())
 
 
 ## Removes gizmos.
 func remove_gizmos() -> void:
 	pass
+	#for gizmo: Gizmo in gizmos:
+		#gizmo.queue_free()
 
 
 func handle_selection_query(

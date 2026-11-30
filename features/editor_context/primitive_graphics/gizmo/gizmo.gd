@@ -90,7 +90,6 @@ func set_is_selected(_is_selected: bool) -> void:
 
 
 func set_gizmo_position(_position: Vector2) -> void:
-	#position = _position
 	var gizmo_grab_size: Vector2 = _get_radius_vector()
 	set_begin(_position - gizmo_grab_size)
 	set_end(_position + gizmo_grab_size)

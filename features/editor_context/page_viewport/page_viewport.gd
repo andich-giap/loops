@@ -142,8 +142,8 @@ func save() -> void:
 ## Adds graphics to the [member contents_layer].
 func add_graphics(graphics: Node) -> void:
 	page_data.is_saved = false
-	if graphics is PolyLine2D:
-		_add_poly_line_2d(graphics as PolyLine2D)
+	if graphics is PrimitiveGraphics2D:
+		_add_primitive_graphics_2d(graphics as PrimitiveGraphics2D)
 	if graphics is LLineEdit:
 		_add_l_line_edit(graphics as LLineEdit)
 	if not graphics.get_parent() == contents_layer:
@@ -313,11 +313,12 @@ func _set_layout_size(page_size: Vector2) -> void:
 		layout.size = layout_size
 
 
-func _add_poly_line_2d(poly_line_2d: PolyLine2D) -> void:
-	poly_line_2d._page_viewport = self
-	poly_line_2d.changed.connect(_on_page_data_content_changed)
-	poly_line_2d.deleted.connect(_on_page_data_content_changed)
-	poly_line_2d.points_editing_toggled.connect(_on_node_editing_toggled.bind(poly_line_2d))
+func _add_primitive_graphics_2d(primitive_graphics_2d: PrimitiveGraphics2D) -> void:
+	primitive_graphics_2d._page_viewport = self
+	primitive_graphics_2d.changed.connect(_on_page_data_content_changed)
+	primitive_graphics_2d.deleted.connect(_on_page_data_content_changed)
+	if primitive_graphics_2d is PolyLine2D:
+		(primitive_graphics_2d as PolyLine2D).points_editing_toggled.connect(_on_node_editing_toggled.bind(primitive_graphics_2d))
 
 
 func _add_l_line_edit(l_line_edit: LLineEdit) -> void:
