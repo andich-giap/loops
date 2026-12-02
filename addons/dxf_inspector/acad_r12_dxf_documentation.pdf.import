@@ -1,0 +1,15 @@
+[remap]
+
+importer="pdf_importer"
+type="PackedScene"
+uid="uid://pwsnl8bny8i3"
+path="res://.godot/imported/acad_r12_dxf_documentation.pdf-e5fbdfbdb1c4bdba3b1c766db9953d37.scn"
+
+[deps]
+
+source_file="res://addons/dxf_inspector/acad_r12_dxf_documentation.pdf"
+dest_files=["res://.godot/imported/acad_r12_dxf_documentation.pdf-e5fbdfbdb1c4bdba3b1c766db9953d37.scn"]
+
+[params]
+
+my_option=false
