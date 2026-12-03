@@ -1,0 +1,15 @@
+[remap]
+
+importer="pdf_importer"
+type="PackedScene"
+uid="uid://dm8iubhrgyewl"
+path="res://.godot/imported/25211.С-АСУ-002.pdf-bdb88994862ae33c20a77e997c23963a.scn"
+
+[deps]
+
+source_file="res://addons/pdf_importer/25211.С-АСУ-002.pdf"
+dest_files=["res://.godot/imported/25211.С-АСУ-002.pdf-bdb88994862ae33c20a77e997c23963a.scn"]
+
+[params]
+
+my_option=false
